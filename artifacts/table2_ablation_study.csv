@@ -1,0 +1,7 @@
+Configuration,Features_Used,ROC-AUC,PR-AUC
+Full Multi-Scale Feature Set (All 34),34,0.6594,0.2242
+Without Statistical (-10 feats),24,0.6579,0.2227
+Without Intermittency (-6 feats),28,0.6573,0.2188
+Without Temporal_Shift (-8 feats),26,0.6605,0.2104
+Without Volatility (-6 feats),28,0.6546,0.2136
+Without Quantile_Tail (-4 feats),30,0.6624,0.225

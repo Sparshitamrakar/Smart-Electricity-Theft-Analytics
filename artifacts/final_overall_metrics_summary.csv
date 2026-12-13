@@ -1,0 +1,14 @@
+Metric,Value
+Accuracy,87.07% (0.8707)
+ROC-AUC Score,0.8887
+PR-AUC (Average Precision),0.4884
+F1-Score (Theft Class),0.4653
+Precision (Theft Class),35.21% (0.3521)
+Recall / Sensitivity (Theft Detection Rate),68.57% (0.6857)
+Specificity (Normal Consumer Accuracy),88.72% (0.8872)
+Optimal Decision Threshold,0.5400
+Total Consumers Evaluated,"25,863"
+True Positives (Caught Thieves),"1,455"
+True Negatives (Cleared Normal),"21,064"
+False Positives (False Alarms),"2,677"
+False Negatives (Missed Thieves),667

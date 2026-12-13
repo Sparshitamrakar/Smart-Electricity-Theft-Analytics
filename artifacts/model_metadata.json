@@ -1,0 +1,88 @@
+{
+  "feature_names": [
+    "mean_kwh",
+    "std_kwh",
+    "median_kwh",
+    "iqr_kwh",
+    "min_kwh",
+    "max_kwh",
+    "range_kwh",
+    "cv_kwh",
+    "skew_kwh",
+    "kurt_kwh",
+    "zero_days_count",
+    "zero_days_ratio",
+    "max_consec_zeros",
+    "low_usage_days_ratio",
+    "active_days_ratio",
+    "zero_to_nonzero_transitions",
+    "first_half_mean",
+    "second_half_mean",
+    "half_ratio",
+    "half_diff",
+    "linear_slope",
+    "last_7d_mean",
+    "last_7d_to_overall_ratio",
+    "max_drop_1d",
+    "mean_abs_diff",
+    "max_spike_1d",
+    "lag1_autocorr",
+    "lag7_autocorr",
+    "rolling_3d_std_mean",
+    "energy_entropy",
+    "q10_kwh",
+    "q90_kwh",
+    "q90_to_q50_ratio",
+    "q10_to_q50_ratio"
+  ],
+  "feature_groups": {
+    "Statistical": [
+      "mean_kwh",
+      "std_kwh",
+      "median_kwh",
+      "iqr_kwh",
+      "min_kwh",
+      "max_kwh",
+      "range_kwh",
+      "cv_kwh",
+      "skew_kwh",
+      "kurt_kwh"
+    ],
+    "Intermittency": [
+      "zero_days_count",
+      "zero_days_ratio",
+      "max_consec_zeros",
+      "low_usage_days_ratio",
+      "active_days_ratio",
+      "zero_to_nonzero_transitions"
+    ],
+    "Temporal_Shift": [
+      "first_half_mean",
+      "second_half_mean",
+      "half_ratio",
+      "half_diff",
+      "linear_slope",
+      "last_7d_mean",
+      "last_7d_to_overall_ratio",
+      "max_drop_1d"
+    ],
+    "Volatility": [
+      "mean_abs_diff",
+      "max_spike_1d",
+      "lag1_autocorr",
+      "lag7_autocorr",
+      "rolling_3d_std_mean",
+      "energy_entropy"
+    ],
+    "Quantile_Tail": [
+      "q10_kwh",
+      "q90_kwh",
+      "q90_to_q50_ratio",
+      "q10_to_q50_ratio"
+    ]
+  },
+  "optimal_threshold": 0.54,
+  "n_days": 26,
+  "train_samples": 25863,
+  "train_theft_rate": 0.082
+}
