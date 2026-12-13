@@ -56,3 +56,9 @@ Smart-Electricity-Theft-Analytics/
     ├── fig2_global_shap_300dpi.png        # Global SHAP feature importance plot
     ├── fig3_london_cross_dataset_300dpi.png # Cross-dataset validation figure
     └── table1–3 & metrics_summary         # Benchmark, ablation, and summary tables
+
+Bash------
+git clone [https://github.com/Sparshitamrakar/Smart-Electricity-Theft-Analytics.git](https://github.com/Sparshitamrakar/Smart-Electricity-Theft-Analytics.git)
+cd Smart-Electricity-Theft-Analytics
+pip install -r requirements.txt
+streamlit run app.py
